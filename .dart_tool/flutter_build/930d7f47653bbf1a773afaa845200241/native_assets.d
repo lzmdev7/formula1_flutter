@@ -1,0 +1,1 @@
+ C:\\Users\\ira_r\\OneDrive\\Escritorio\\CursosFernando\\formula1_flutter\\.dart_tool\\flutter_build\\930d7f47653bbf1a773afaa845200241\\native_assets.yaml: 
